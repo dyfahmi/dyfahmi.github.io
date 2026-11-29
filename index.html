@@ -128,6 +128,12 @@
   .cert .frame{aspect-ratio:10/7; background:#fff; border:1px solid rgba(14,26,107,.2); border-radius:4px; overflow:hidden;}
   .cert .frame img{width:100%; height:100%; object-fit:contain; display:block;}
   .cert figcaption{margin-top:10px; font-size:.8rem; line-height:1.5; color:var(--grey-text); text-align:center;}
+  .cert-more{margin-top:40px; padding-top:26px; border-top:1px solid rgba(14,26,107,.16);}
+  .cert-more h3{font-weight:700; font-size:1.05rem; color:var(--blue-deep); margin-bottom:6px;}
+  .cert-list{list-style:none; display:grid; grid-template-columns:1fr 1fr; gap:0 40px;}
+  .cert-list li{padding:11px 0; border-bottom:1px solid rgba(14,26,107,.12); font-size:.88rem; line-height:1.55; color:var(--grey-text);}
+  .cert-list li strong{display:block; color:var(--blue-deep); font-weight:600;}
+  @media (max-width:760px){ .cert-list{grid-template-columns:1fr;} }
   .cert figcaption strong{display:block; color:var(--blue-deep); font-weight:600;}
 
   .grid-2{display:grid; grid-template-columns:repeat(auto-fit,minmax(360px,1fr)); gap:10px 48px; margin-top:10px;}
@@ -390,7 +396,18 @@
           <figcaption><strong>Peserta Pelatihan <em lang="en">Software</em> Eagle</strong>HIMA Elektro Industri PENS, 22 Maret 2025</figcaption>
         </figure>
       </div>
-      <a class="btn-link" href="sertifikat.html">Lihat Semua Sertifikat</a>
+      <div class="cert-more">
+        <h3>Sertifikat lainnya</h3>
+        <ul class="cert-list">
+          <li><strong>Panitia <em lang="en">Life Management Training</em> 2025</strong>Politeknik Elektronika Negeri Surabaya, 6 sampai 7 Desember 2025</li>
+          <li><strong>Peserta <em lang="en">Life Management Training</em> PENS 2025</strong>Sinergi97 Consulting, 6 sampai 7 Desember 2025</li>
+          <li><strong>Anggota Divisi Sponsor dan Pendanaan</strong>Bina Desa Jilid XI, FKMB Suramadu, 27 Juli sampai 9 Agustus 2025</li>
+          <li><strong>Peserta LKMM Tingkat Dasar</strong>Badan Eksekutif Mahasiswa PENS, 2 sampai 4 Mei 2025</li>
+          <li><strong>Staf Terbaik</strong><em lang="en">Society of Renewable Energy</em> PENS, periode 1, 2024 sampai 2025</li>
+          <li><strong>Relawan Bidikmisi Mengajar 2024</strong>Sekolah Rakyat Kejawan, Surabaya, 2024</li>
+          <li><strong>Panitia Bakti Sosial Donor Darah</strong>Surabaya, 2 November 2024</li>
+        </ul>
+      </div>
     </div>
   </section>
 
